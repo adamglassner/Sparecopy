@@ -19,7 +19,7 @@ public partial class SettingsView : UserControl
             _ => ThemeSystem,
         }).IsChecked = true;
 
-        AboutTitle.Text = $"Sparecopy {App.Version} (preview)";
+        AboutTitle.Text = $"SafeHawk {App.Version} (preview)";
         DataFolderText.Text = $"Settings are saved in {AppSettings.Folder}";
         _ready = true;
     }

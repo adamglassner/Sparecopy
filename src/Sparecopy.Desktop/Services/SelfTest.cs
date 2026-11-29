@@ -7,7 +7,7 @@ using Sparecopy.Models;
 namespace Sparecopy.Services;
 
 /// <summary>
-/// Headless checks run by CI: <c>Sparecopy.exe --self-test result.txt</c>.
+/// Headless checks run by CI: <c>SafeHawk.exe --self-test result.txt</c>.
 /// Opens every page in both themes and shows a toast. Exit code = number of failures.
 /// </summary>
 public static class SelfTest
@@ -49,7 +49,7 @@ public static class SelfTest
 
     public static async Task<int> RunAsync(MainWindow window)
     {
-        Report.AppendLine($"Sparecopy {App.Version} self-test {DateTime.Now:u}");
+        Report.AppendLine($"SafeHawk {App.Version} self-test {DateTime.Now:u}");
 
         foreach (var theme in new[] { AppTheme.Light, AppTheme.Dark })
         {

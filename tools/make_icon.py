@@ -1,4 +1,4 @@
-"""Generates the Sparecopy icon. Run: python tools/make_icon.py
+"""Generates the SafeHawk icon. Run: python tools/make_icon.py
 Writes src/Sparecopy.Desktop/Assets/sparecopy.ico + .png, assets/sparecopy-256.png (used by the
 Bytehawk Studio Launcher) and tools/icon-preview.png."""
 from PIL import Image, ImageDraw, ImageFilter

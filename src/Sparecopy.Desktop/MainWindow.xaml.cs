@@ -18,7 +18,7 @@ public partial class MainWindow : Window
         Instance = this;
 
         ModuleBar.ItemsSource = ModuleCatalog.Toolbar;
-        StatusText.Text = $"Sparecopy {App.Version} (preview) · © 2026 Bytehawk Studio · free & open source (MIT)";
+        StatusText.Text = $"SafeHawk {App.Version} (preview) · © 2026 Bytehawk Studio · free & open source (MIT)";
 
         _toastTimer.Tick += (_, _) =>
         {

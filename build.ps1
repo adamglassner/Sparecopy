@@ -1,7 +1,7 @@
-# Builds Sparecopy:
-#   1. publishes the self-contained single-file exe -> dist\Sparecopy.exe
-#   2. zips it as the portable download             -> dist\Sparecopy-<version>-win-x64.zip
-#   3. compiles the Inno Setup installer            -> dist\Sparecopy-<version>-Setup.exe
+# Builds SafeHawk:
+#   1. publishes the self-contained single-file exe -> dist\SafeHawk.exe
+#   2. zips it as the portable download             -> dist\SafeHawk-<version>-win-x64.zip
+#   3. compiles the Inno Setup installer            -> dist\SafeHawk-<version>-Setup.exe
 # Requirements: .NET 8 SDK, Inno Setup 6 (winget install JRSoftware.InnoSetup)
 #
 #   .\build.ps1                     # version from the .csproj
@@ -41,13 +41,13 @@ if (Test-Path $publish) { Remove-Item $publish -Recurse -Force }
     -p:Version=$Version -p:AssemblyVersion="$Version.0" -p:FileVersion="$Version.0" -p:InformationalVersion=$Version `
     -o $publish
 if ($LASTEXITCODE -ne 0) { throw 'dotnet publish failed' }
-Copy-Item (Join-Path $publish 'Sparecopy.exe') (Join-Path $dist 'Sparecopy.exe') -Force
-Write-Host "Built $dist\Sparecopy.exe"
+Copy-Item (Join-Path $publish 'SafeHawk.exe') (Join-Path $dist 'SafeHawk.exe') -Force
+Write-Host "Built $dist\SafeHawk.exe"
 
 Write-Host '== Portable zip ==' -ForegroundColor Cyan
-$zip = Join-Path $dist "Sparecopy-$Version-win-x64.zip"
+$zip = Join-Path $dist "SafeHawk-$Version-win-x64.zip"
 if (Test-Path $zip) { Remove-Item $zip -Force }
-Compress-Archive -Path (Join-Path $publish 'Sparecopy.exe'), (Join-Path $root 'LICENSE') -DestinationPath $zip
+Compress-Archive -Path (Join-Path $publish 'SafeHawk.exe'), (Join-Path $root 'LICENSE') -DestinationPath $zip
 Write-Host "Built $zip"
 
 if ($SkipInstaller) { return }
@@ -60,6 +60,6 @@ $iscc = @(
 ) | Where-Object { Test-Path $_ } | Select-Object -First 1
 if (-not $iscc) { throw 'Inno Setup 6 (ISCC.exe) not found. Install it with: winget install JRSoftware.InnoSetup' }
 
-& $iscc "/DPublishDir=$publish" "/DMyAppVersion=$Version" (Join-Path $root 'installer\Sparecopy.iss')
+& $iscc "/DPublishDir=$publish" "/DMyAppVersion=$Version" (Join-Path $root 'installer\SafeHawk.iss')
 if ($LASTEXITCODE -ne 0) { throw 'Inno Setup compile failed' }
-Write-Host "Built $dist\Sparecopy-$Version-Setup.exe" -ForegroundColor Green
+Write-Host "Built $dist\SafeHawk-$Version-Setup.exe" -ForegroundColor Green

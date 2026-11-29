@@ -8,12 +8,12 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
     <RootNamespace>Sparecopy</RootNamespace>
-    <AssemblyName>Sparecopy</AssemblyName>
-    <Product>Sparecopy</Product>
+    <AssemblyName>SafeHawk</AssemblyName>
+    <Product>SafeHawk</Product>
     <Company>Bytehawk Studio</Company>
     <Description>Self-hosted backup for your family's computers and phones, to a NAS, server or USB drive.</Description>
     <!-- Releasing: change this and push to main. CI builds, tests and publishes GitHub Release v<Version>. -->
-    <Version>0.1.0</Version>
+    <Version>0.2.0</Version>
     <Authors>Bytehawk Studio</Authors>
     <Copyright>© 2026 Bytehawk Studio. MIT License.</Copyright>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>

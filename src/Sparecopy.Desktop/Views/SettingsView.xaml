@@ -23,8 +23,8 @@
                     <TextBlock Text="THIS PC" Style="{StaticResource SectionLabel}" />
                 </DockPanel>
                 <TextBlock Style="{StaticResource Muted}" Margin="0,0,0,10"
-                           Text="Protect this computer: give it a name and location, choose its backup plans, and let Sparecopy run quietly in the background when Windows starts." />
-                <CheckBox Content="Start Sparecopy with Windows and run backups in the background" IsEnabled="False" />
+                           Text="Protect this computer: give it a name and location, choose its backup plans, and let SafeHawk run quietly in the background when Windows starts." />
+                <CheckBox Content="Start SafeHawk with Windows and run backups in the background" IsEnabled="False" />
                 <CheckBox Content="Show a notification when a backup finishes or fails" IsEnabled="False" />
                 <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
                     <Button Content="Back up this PC" Style="{StaticResource PrimaryButton}" Margin="0,0,8,0"
@@ -44,10 +44,10 @@
                     <TextBlock Text="SPARECOPY SERVER" Style="{StaticResource SectionLabel}" />
                 </DockPanel>
                 <TextBlock Style="{StaticResource Muted}" Margin="0,0,0,10"
-                           Text="Connect this PC to your Sparecopy Server (running in Docker on your NAS or home server) so it shows up on the family dashboard, even from another house." />
+                           Text="Connect this PC to your SafeHawk Server (running in Docker on your NAS or home server) so it shows up on the family dashboard, even from another house." />
                 <DockPanel>
                     <Button DockPanel.Dock="Right" Content="Connect" Style="{StaticResource PrimaryButton}" Margin="10,0,0,0"
-                            Click="Soon_Click" Tag="Connecting to Sparecopy Server" />
+                            Click="Soon_Click" Tag="Connecting to SafeHawk Server" />
                     <TextBox Text="http://nas.local:8460" IsEnabled="False" />
                 </DockPanel>
             </StackPanel>

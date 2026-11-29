@@ -15,7 +15,7 @@ public partial class App : Application
     /// <summary>Raised after the light/dark palette has been swapped.</summary>
     public static event EventHandler? ThemeChanged;
 
-    /// <summary>Optional first page from the command line: <c>Sparecopy.exe --page devices</c>.</summary>
+    /// <summary>Optional first page from the command line: <c>SafeHawk.exe --page devices</c>.</summary>
     public static string? StartPage { get; private set; }
 
     /// <summary>Version shown in the status bar and Settings, e.g. "0.1.0".</summary>
@@ -41,7 +41,7 @@ public partial class App : Application
             args.Handled = true;
             if (SelfTest.IsRunning) { SelfTest.RecordUnhandled(args.Exception); return; }
             MessageBox.Show("Something went wrong.\n\n" + args.Exception.Message,
-                "Sparecopy", MessageBoxButton.OK, MessageBoxImage.Warning);
+                "SafeHawk", MessageBoxButton.OK, MessageBoxImage.Warning);
         };
 
         // Follow Windows when the user picked "System".

@@ -1,7 +1,7 @@
 namespace Sparecopy.Models;
 
 /// <summary>
-/// Every section of Sparecopy. In this preview only Overview has its own page; the rest
+/// Every section of SafeHawk. In this preview only Overview has its own page; the rest
 /// show a "coming soon" page built from the text here.
 /// </summary>
 public static class ModuleCatalog
@@ -24,14 +24,14 @@ public static class ModuleCatalog
             Title = "Devices",
             ToolbarLabel = "Devices",
             Glyph = "",
-            Tagline = "The computers and phones Sparecopy looks after, at every house.",
+            Tagline = "The computers and phones SafeHawk looks after, at every house.",
             Description = "Add each PC, laptop and phone you want to protect: yours, and your family's. Devices are grouped by location, so your place and your parents' house each get their own section, and you can see at a glance which ones are online, when they last backed up and what needs attention.",
             PrimaryAction = "Add device",
             Kpis = ["Devices", "Online now", "Need attention", "Locations"],
             Columns = ["Device", "Owner", "Location", "Backup plans", "Last backup", "Status"],
             Features =
             [
-                "Add a PC with a small Sparecopy agent",
+                "Add a PC with a small SafeHawk agent",
                 "Group devices by location (house)",
                 "Online / offline and last seen",
                 "Owner, model and disk space",
@@ -71,7 +71,7 @@ public static class ModuleCatalog
             ToolbarLabel = "Destinations",
             Glyph = "",
             Tagline = "The NAS shares, server folders and USB drives your backups are kept on.",
-            Description = "Add the places backups can go once, then pick them in any backup plan. Sparecopy keeps an eye on free space and tells you when a drive is getting full, offline or has been unplugged for too long.",
+            Description = "Add the places backups can go once, then pick them in any backup plan. SafeHawk keeps an eye on free space and tells you when a drive is getting full, offline or has been unplugged for too long.",
             PrimaryAction = "Add destination",
             Kpis = ["Destinations", "Online", "Space used", "Space free"],
             Columns = ["Destination", "Type", "Location", "Used", "Devices", "Status"],
@@ -163,7 +163,7 @@ public static class ModuleCatalog
             ToolbarLabel = "Mobile",
             Glyph = "",
             Tagline = "Back up phones, and check on everyone's backups from your phone.",
-            Description = "The Sparecopy app for Android and iPhone backs up photos and videos to your NAS or server, and shows the whole family's backups from wherever you are. On iPhone, backups run while the app is open or the phone is charging on Wi-Fi, because iOS limits background work.",
+            Description = "The SafeHawk app for Android and iPhone backs up photos and videos to your NAS or server, and shows the whole family's backups from wherever you are. On iPhone, backups run while the app is open or the phone is charging on Wi-Fi, because iOS limits background work.",
             PrimaryAction = "Set up a phone",
             Kpis = ["Phones", "Backed up today", "Photos protected", "Not seen lately"],
             Columns = ["Phone", "Owner", "Backs up", "Last backup", "Status"],
@@ -182,11 +182,11 @@ public static class ModuleCatalog
         new ModuleInfo
         {
             Key = "server",
-            Title = "Sparecopy Server",
+            Title = "SafeHawk Server",
             ToolbarLabel = "Server",
             Glyph = "",
             Tagline = "One web dashboard for every backup, reachable from any of your devices.",
-            Description = "Sparecopy Server runs in Docker on your NAS or a home server. It keeps the list of devices, plans and backup history (your files stay on your own destinations) and serves the web dashboard. Devices at other houses connect to it through a secure relay, so you can check on your parents' PC from your own place without opening ports on anyone's router.",
+            Description = "SafeHawk Server runs in Docker on your NAS or a home server. It keeps the list of devices, plans and backup history (your files stay on your own destinations) and serves the web dashboard. Devices at other houses connect to it through a secure relay, so you can check on your parents' PC from your own place without opening ports on anyone's router.",
             PrimaryAction = "Connect to server",
             Kpis = ["Server", "Devices connected", "Houses", "Uptime"],
             Columns = ["Device", "Location", "Connection", "Agent version", "Last check-in"],

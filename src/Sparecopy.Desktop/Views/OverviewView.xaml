@@ -31,8 +31,8 @@
                 <TextBlock DockPanel.Dock="Left" Text="&#xE946;" Style="{StaticResource Icon}" FontSize="18"
                            Foreground="{DynamicResource Brush.Accent}" Margin="0,0,12,0" VerticalAlignment="Top" />
                 <TextBlock TextWrapping="Wrap" LineHeight="19">
-                    <Run Text="Welcome to the Sparecopy preview." FontWeight="SemiBold" />
-                    <Run Text="This first release sets up the app. Nothing is being backed up yet: devices, backup plans, schedules, restores, phones and Sparecopy Server are all coming soon. Pick any section above to see what's planned." />
+                    <Run Text="Welcome to the SafeHawk preview." FontWeight="SemiBold" />
+                    <Run Text="This first release sets up the app. Nothing is being backed up yet: devices, backup plans, schedules, restores, phones and SafeHawk Server are all coming soon. Pick any section above to see what's planned." />
                 </TextBlock>
             </DockPanel>
         </Border>
@@ -165,7 +165,7 @@
                                        Foreground="{DynamicResource Brush.OnAccent}" />
                         </Border>
                         <StackPanel>
-                            <TextBlock Text="Run Sparecopy Server" FontWeight="SemiBold" FontSize="14" />
+                            <TextBlock Text="Run SafeHawk Server" FontWeight="SemiBold" FontSize="14" />
                             <TextBlock Style="{StaticResource Muted}" Margin="0,3,0,0" LineHeight="18"
                                        Text="Install it in Docker on your NAS or a home server. It hosts a dashboard you can open from any of your devices." />
                         </StackPanel>
@@ -179,7 +179,7 @@
                         <StackPanel>
                             <TextBlock Text="Add your devices" FontWeight="SemiBold" FontSize="14" />
                             <TextBlock Style="{StaticResource Muted}" Margin="0,3,0,0" LineHeight="18"
-                                       Text="Put Sparecopy on each PC and phone, at your place or your family's. Devices in other houses connect securely with no router setup." />
+                                       Text="Put SafeHawk on each PC and phone, at your place or your family's. Devices in other houses connect securely with no router setup." />
                         </StackPanel>
                     </DockPanel>
                     <DockPanel Margin="0,0,20,0">
